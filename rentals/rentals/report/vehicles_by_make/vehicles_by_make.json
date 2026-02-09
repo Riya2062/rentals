@@ -1,0 +1,42 @@
+{
+ "add_total_row": 0,
+ "add_translate_data": 0,
+ "columns": [
+  {
+   "fieldname": "make",
+   "fieldtype": "Data",
+   "label": "Make",
+   "width": 0
+  },
+  {
+   "fieldname": "make_count",
+   "fieldtype": "Int",
+   "label": "Number of Vehicle",
+   "width": 0
+  }
+ ],
+ "creation": "2026-02-06 15:21:27.711606",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "letter_head": null,
+ "modified": "2026-02-06 15:34:59.941572",
+ "modified_by": "Administrator",
+ "module": "Rentals",
+ "name": "Vehicles by Make",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "query": "SELECT make,COUNT(*)\nFROM tabVehicle\nGROUP BY make;",
+ "ref_doctype": "Vehicle",
+ "report_name": "Vehicles by Make",
+ "report_type": "Query Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "timeout": 0
+}
